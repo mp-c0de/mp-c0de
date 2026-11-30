@@ -22,7 +22,7 @@ The code behind these is private: it is either my employer's or a commercial pro
 
 - [Security news](https://mpcode.dev/news/) in English and [Lithuanian](https://mpcode.dev/lt/naujienos/). The pipeline behind it uses a confined agent to triage advisories and draft articles; nothing publishes without my review.
 - [`security-news-agent`](https://github.com/mp-c0de/security-news-agent): the watcher, the confined agent and the deploy gate behind those articles, with the threat model and what each red-team probe missed.
-- Six small apps on the App Store (iOS, watchOS, macOS), in Swift and SwiftUI, among them [Combi Fit Track](https://apps.apple.com/gb/app/combi-fit-track/id6759876567) and [NutriTrack + AI](https://apps.apple.com/gb/app/nutritrack-ai/id6758859001).
+- Five small apps on the App Store (iOS, watchOS, macOS), in Swift and SwiftUI, among them [Combi Fit Track](https://apps.apple.com/gb/app/combi-fit-track/id6759876567) and [NutriTrack + AI](https://apps.apple.com/gb/app/nutritrack-ai/id6758859001).
 
 The older public repositories are from 2025, mostly university coursework.
 
